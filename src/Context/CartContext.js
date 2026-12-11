@@ -57,7 +57,7 @@ export const CartProvider = ({ children }) => {
                     : item
             )
         );
-    };
+    }; 
 
     const clearCart = () => {
         setCartItems([]);
